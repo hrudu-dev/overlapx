@@ -1,0 +1,23 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C++/HIP build artifacts
+build/
+*.o
+*.obj
+*.so
+*.dll
+*.exe
+*.out
+
+# VSCode settings
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Benchmark results
+benchmarks/results/

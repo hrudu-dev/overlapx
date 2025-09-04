@@ -82,8 +82,7 @@ OverlapX represents the idea of **scaling AI efficiently across clusters**, enab
 ## 📂 Repository Structure  
 
 overlapx/
-│── kernels/
-│ ├── all_to_all/
+**Optimizing Multi-GPU Kernels with Overlapped Communication and Computation**  
 │ ├── gemm_reducescatter/
 │ ├── allgather_gemm/
 │
